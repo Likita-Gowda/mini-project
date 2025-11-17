@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Quick Tomato Pasta",
+    "cuisine": "Italian",
+    "prep_time": 25,
+    "ingredients": ["pasta", "canned tomatoes", "garlic", "basil", "olive oil"]
+  },
+  {
+    "id": 2,
+    "name": "Chicken Stir-Fry",
+    "cuisine": "Asian",
+    "prep_time": 40,
+    "ingredients": ["chicken breast", "soy sauce", "rice", "broccoli", "ginger"]
+  },
+  {
+    "id": 3,
+    "name": "Simple Bean Chili",
+    "cuisine": "Mexican",
+    "prep_time": 60,
+    "ingredients": ["black beans", "tomato sauce", "chili powder", "onion", "peppers"]
+  },
+  {
+    "id": 4,
+    "name": "Lemon Herb Salmon",
+    "cuisine": "Mediterranean",
+    "prep_time": 35,
+    "ingredients": ["salmon fillet", "lemon", "dill", "asparagus", "olive oil"]
+  },
+  {
+    "id": 5,
+    "name": "Easy Fried Rice",
+    "cuisine": "Asian",
+    "prep_time": 30,
+    "ingredients": ["rice", "egg", "peas", "soy sauce", "chicken"]
+  }
+]

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Recipe Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🍳 Recipe Finder & Planner</h1>
+    </header>
+
+    <div class="container">
+        <div id="controls">
+            <input type="text" id="search-input" placeholder="Search name or ingredient...">
+            
+            <select id="cuisine-filter">
+                <option value="">All Cuisines</option>
+                <option value="Italian">Italian</option>
+                <option value="Asian">Asian</option>
+                <option value="Mexican">Mexican</option>
+                <option value="Mediterranean">Mediterranean</option>
+            </select>
+            
+            <input type="number" id="time-filter" placeholder="Max Time (min)" value="">
+        </div>
+
+        <div id="highlight-control">
+            <input type="text" id="highlight-input" placeholder="Ingredient to highlight...">
+        </div>
+
+        <div id="recipe-results">
+            <p class="initial-message">Enter a search term or apply filters to find recipes.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
